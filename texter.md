@@ -1,6 +1,6 @@
 # Texter till Café Mynta
 
-Alla texter och alt-texter till webbplatsen. Kopiera härifrån så slipper du skriva av designbilderna.
+Alla texter och alt-texter till webbplatsen. Kopiera härifrån så slipper du skriva av designbilderna.s
 
 ## På alla sidor
 
